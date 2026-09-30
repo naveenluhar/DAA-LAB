@@ -65,3 +65,15 @@ Conclusion
 BFS and DFS are important graph traversal techniques.
 Both methods help in searching and exploring graph nodes efficiently.
 Their implementation improves understanding of graph data structures.
+
+practical 9
+
+Summary
+
+ Prim’s Algorithm is used to find the **Minimum Spanning Tree (MST)** of a weighted graph.\
+ It starts from any vertex and repeatedly selects the **minimum-weight edge** connecting a selected vertex to an unselected vertex.\
+ The algorithm continues until all vertices are included in the MST.
+
+ Conclusion
+
+ Prim’s Algorithm efficiently connects all vertices with the **minimum possible total edge weight** without forming cycles.
